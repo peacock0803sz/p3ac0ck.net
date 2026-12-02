@@ -7,6 +7,10 @@
 #   event: イベント名
 #   video: https://youtu.be/... # optional
 #   date: 2024-09-07 # optional; overrides the date in src/slugs.json
+- slug: techbull5
+  title: 手動反映は初回だけ
+  event: TechBull mini LT&交流会！#5
+
 - slug: ll2025
   title: Pythonパッケージマネージャの過去と現在と未来
   event: Learn Languages 2025
