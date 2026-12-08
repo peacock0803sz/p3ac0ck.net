@@ -4,6 +4,16 @@
 #   title: 記事タイトル
 #   lang: ja
 #   pubDate: 2026-04-15
+- slug: https://peacock0803sz.hatenablog.jp/entry/good-bought-2026
+  title: 2026年に買って良かったなと思ったモノ
+  lang: ja
+  pubDate: 2026-12-08
+
+- slug: https://tech.groove-x.com/entry/sre-measurement-with-saenm
+  title: GKEのSpot preemptionをSAENMとJupyterで追った記録
+  lang: ja
+  pubDate: 2026-12-07
+
 - slug: https://tech.groove-x.com/entry/gcloud-readonly-mcp
   title: 社内向けにGoogle Cloudのread-only MCPサーバーを追加しました
   lang: ja
