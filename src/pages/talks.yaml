@@ -7,6 +7,10 @@
 #   event: イベント名
 #   video: https://youtu.be/... # optional
 #   date: 2024-09-07 # optional; overrides the date in src/slugs.json
+- slug: k8snovice43
+  title: 施策の前に分母を決める
+  event: "Kubernetes Novice Tokyo #43"
+
 - slug: techbull5
   title: 手動反映は初回だけ
   event: TechBull mini LT&交流会！#5
